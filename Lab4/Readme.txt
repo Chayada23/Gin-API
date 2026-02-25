@@ -1,5 +1,6 @@
 How to run main.go?
-If you've already installed go language and c++ in your computer.
+If you've already installed go and c++ in your computer.
+Open folder in VS code and open terminal.
 -cd Lab4
 -go run main.go
 
